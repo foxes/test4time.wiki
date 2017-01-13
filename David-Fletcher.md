@@ -1,0 +1,10 @@
+# Journal for David Fletcher
+----
+### Total time: 
+---
++ 1/13/2017
+  + blah blah blah blah
++ 1/xx/2017
+  + blah blah blah blah
+
+etc
