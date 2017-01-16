@@ -10,4 +10,9 @@
   + .5 hours
     + Contacting sponsor
     + Creating list of questions to ask sponsor
++ 1/16/2017
+  + 1 hour
+    + Driving to meet sponsor
+    + meeting sponsor
+
 
