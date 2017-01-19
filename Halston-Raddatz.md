@@ -14,5 +14,8 @@
   + 1 hour
     + Driving to meet sponsor
     + meeting sponsor
-
++ 1/19/2017
+  + 2.5 hours
+    + scheduled class
+    + writing prospectus, posted on wiki
 
