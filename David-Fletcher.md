@@ -1,15 +1,15 @@
 # Journal for David Fletcher
 ----
-### Total: 0 hours
+### Total: 1.5 hours
 ---
 + 1/13/2017
-  + 0 hours
-    + Created Journal
-    + Installed Zenhub Extension
-+ 1/xx/2017
-  + X hours
-    + learning blah blah blah
-    + Testing blah blah blah
-    + Reading blah blah blah
+  + 10 minutes
+    + Created Journal.
+    + Installed Zenhub Extension.
++ 1/16/2017
+  + 30 minutes
+    + Had team meeting with sponsor.
++ 1/18/2017
+  + 1 hour
+    + Worked on prospectus.
 
-etc
