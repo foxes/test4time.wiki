@@ -15,4 +15,4 @@
 + 1/19/2017
   + 1 hour
     + Completed Github bootcamp.
-    
+    ![](https://s3-us-west-1.amazonaws.com/powr/defaults/image-slider2.jpg)
