@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 1.5 hours
+### Total: 2.5 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -12,4 +12,7 @@
 + 1/18/2017
   + 1 hour
     + Worked on prospectus.
-
++ 1/19/2017
+  + 1 hour
+    + Completed Github bootcamp.
+    
