@@ -15,4 +15,4 @@
 + 1/19/2017
   + 1 hour
     + Completed Github bootcamp.
-    http://imgur.com/Ow2uJjA
+    ![](http://imgur.com/Ow2uJjA)
