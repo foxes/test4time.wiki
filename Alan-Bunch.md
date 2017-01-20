@@ -11,12 +11,13 @@
 + 1/17/2017
   +  1.5 hours
     + worked on prospectus and read ethics code
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
++ 1/19/2017
+  + .25 hours
+    + added issues to backlog
++ 1/20/2017
+  + 1.5 hours
+    + git bootcamp
+![](http://imgur.com/a/uUGGh)
 + 1//2017
   +  hours
     + 
