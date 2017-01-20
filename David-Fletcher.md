@@ -16,4 +16,4 @@
   + 1 hour
     + Completed Github bootcamp.
     
-![](http://imgur.com/Ow2uJjA)
+![](http://imgur.com/Ow2uJjA.jpg)
