@@ -17,6 +17,7 @@
 + 1/20/2017
   + 1.5 hours
     + git bootcamp
+
 ![](http://imgur.com/a/uUGGh)
 + 1//2017
   +  hours
