@@ -18,4 +18,8 @@
   + 2.5 hours
     + scheduled class
     + writing prospectus, posted on wiki
++ 1/20/2017
+  + 1.5 hours
+    + completed git bootcamp
 
+![](http://i.imgur.com/oEKmpsA.png)
