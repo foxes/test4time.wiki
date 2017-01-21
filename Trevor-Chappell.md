@@ -12,4 +12,4 @@
 + 1/20/2017
   + .5 hours
     + Finished github bootcamp
-![]([IMG]http://i65.tinypic.com/2e0p9pw.png[/IMG])
+![](http://imgur.com/a/8DhO6)
