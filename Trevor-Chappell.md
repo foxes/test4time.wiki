@@ -12,4 +12,4 @@
 + 1/20/2017
   + .5 hours
     + Finished github bootcamp
-![](http://imgur.com/a/8DhO6)
+![]([Imgur](http://i.imgur.com/ChgRJ9t.png))
