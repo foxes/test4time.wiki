@@ -3,11 +3,10 @@
 ### Total: x hours
 ---
 + 1/13/2017
-  + X hours
+  + .5 hours
     + Installed ZenHub extension
     + Created Journal
-+ 1/xx/2017
-  + X hours
-    + learning blah blah blah
-    + Testing blah blah blah
-    + Reading blah blah blah
++ 1/16/2017
+  + .5 hours
+    + Met with sponsor
++ 1/20/2017
