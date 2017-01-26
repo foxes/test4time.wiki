@@ -1,1 +1,2 @@
-Resources for the project
+FitBit API:
+  + https://dev.fitbit.com/
