@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 2.5 hours
+### Total: 4 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -17,3 +17,9 @@
     + Completed Github bootcamp.
     
 ![](http://imgur.com/Ow2uJjA.jpg)
+
++ 1/26/2017
+  + 1 hour
+    + Researched Fitness Tracker APIs
+  + .5 hours
+    + Met with sponsor
