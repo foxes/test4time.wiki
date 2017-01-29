@@ -18,6 +18,7 @@
 ## Division of Labor
 * David Fletcher:
   * Implements service that retrieves data from the Fitbit Server to the application using the Fitbit API 
+  * Uses Jackson API to parse the retrieved JSON data from the Fitbit Servers.
 
 ## Team Work Policies
 * Meet with sponsor every Thursday
