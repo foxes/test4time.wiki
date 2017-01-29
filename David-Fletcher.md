@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 6 hours
+### Total: 7 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -28,3 +28,6 @@
     + Created structure for feasibility report
   + 1.5 hours
     + Researched Fitbit API and how to communicate with database
++ 1/29/2017
+  + 1 hour
+    + Worked on Feasibility Presentation
