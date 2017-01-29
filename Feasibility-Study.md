@@ -14,7 +14,9 @@
 
 ## Division of Labor
 * David Fletcher:
-  * Retrieves data from the Fitbit Server to the application using the Fitbit API 
+  * Implements service that retrieves data from the Fitbit Server to the application using the Fitbit API 
 
 ## Team Work Policies
-
+* Meet with sponsor every Thursday
+* Keep GitHub updated 
+* Maintain communication with other team members
