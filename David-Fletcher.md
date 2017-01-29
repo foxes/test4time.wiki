@@ -23,3 +23,8 @@
     + Researched Fitness Tracker APIs
   + .5 hours
     + Met with sponsor
++ 1/28/2017
+  + .5 hours
+    + Created structure for feasibility report
+  + 1.5 hours
+    + Researched Fitbit API and how to communicate with database
