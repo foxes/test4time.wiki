@@ -7,6 +7,7 @@
 ## Code Repository Organization
 
 ## Database Information
+* There should be no database required. The data is stored on the Fitbit servers and synced with our application.
 
 ## System Organization
 
