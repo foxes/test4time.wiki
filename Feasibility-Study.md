@@ -3,6 +3,7 @@
 
 ## Frameworks/Libraries
 * Fitbit API (JSON)
+* Jackson (JSON Parser)
 
 ## Code Repository Organization
 
@@ -10,6 +11,7 @@
 * There should be no database required. The data is stored on the Fitbit servers and synced with our application.
 
 ## System Organization
+* The Fitbit will sync its data with the Fitbit server. The Test4Time application will communicate with the Fitbit Server to retrieve and process the data.
 
 ## Requirements/Solutions
 
