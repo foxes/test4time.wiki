@@ -1,26 +1,52 @@
-## Languages
-* Java
+## Test4Time android application Feasibility Study
+### Software Languages
+* Java 1.8
+-- Developing android application, to be imported using Gradle
 
-## Frameworks/Libraries
+### Frameworks/Libraries
+* Android (4.4 - 7.0.1)
+-- Application will developed for Android devices that are using software versions 4.4 (KitKat) to 7.0.1 (Nougat)
 * Fitbit API (JSON)
+-- Application will use Fitbit's properietry API for many of its features
 * Jackson (JSON Parser)
+-- Used to access and manipulate data from Fitbit's propietry API
 
-## Code Repository Organization
+### Feature Requirements
+* "Admin"/Parent menu
+-- Parent/guardian has to be able to set the step requirement for their child, we will incorporate menu that will appear
+    when you swipe down on the phone (with the app open) and uses a passcode to access a parental menu that can be used to add, alter, remove, or temporarily ignore the step requirement. 
+* App locking
+-- insert how we plan to do this here, im not really sure at the moment
+* Step requirement
+-- Using Fitbit's propietry API, we will sync steps alloted from the users fitness band. They will be displayed in the app and once the Admin-set step requirement is reached, the app locking function of the app will disengage and allow the user access to the previously locked applications.
+* Functional UI
+-- Interface will be attractive and functional at all resolutions, on varying devices, incorporating design elements
+from Google's material guidelines (https://material.io/guidelines/).
 
-## Database Information
+### Code Repository Organization
+* Create new Issues for feature discussion, feature implementation, enhancements, or bugs
+* Each issue should be made into its own branch if it would require more than 1 significant commit (and commits should be small and focused). This way we can more easily detect and manage merge conflicts
+* Code reviews by every other member of the repository; comment directly on pull requests, cite lines, etc. when a pull request is submitted
+* Discuss with all members before merging pull requests
+* Collaborators should comment on issues directly for discussion related to the issue, but also added to the Github issue when a final decision/suggestion/whatever has been reached, so that the communication is visibly tied to the code
+
+### Database Information
 * There should be no database required. The data is stored on the Fitbit servers and synced with our application.
 
-## System Organization
+### System Organization
 * The Fitbit will sync its data with the Fitbit server. The Test4Time application will communicate with the Fitbit Server to retrieve and process the data.
 
-## Requirements/Solutions
+### Requirements/Solutions
 
-## Division of Labor
+### Division of Labor
 * David Fletcher:
   * Implements service that retrieves data from the Fitbit Server to the application using the Fitbit API 
   * Uses Jackson API to parse the retrieved JSON data from the Fitbit Servers.
+* Halston Raddatz:
+  * Working with design and construction of User Interface 
+  * Working with admin panel
 
-## Team Work Policies
-* Meet with sponsor every Thursday
-* Keep GitHub updated 
+### Team Work Policies
+* Meet with sponsor at least once every two weeks
+* Keep GitHub journals updated
 * Maintain communication with other team members
