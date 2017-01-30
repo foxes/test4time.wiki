@@ -7,9 +7,9 @@
 * Android (4.4 - 7.0.1)
 -- Application will developed for Android devices that are using software versions 4.4 (KitKat) to 7.0.1 (Nougat)
 * Fitbit API (JSON)
--- Application will use Fitbit's properietry API for many of its features
+-- Application will use Fitbit's proprietary API for many of its features
 * Jackson (JSON Parser)
--- Used to access and manipulate data from Fitbit's propietry API
+-- Used to access and manipulate data from Fitbit's proprietary API
 
 ### Feature Requirements
 * "Admin"/Parent menu
@@ -18,7 +18,7 @@
 * App locking
 -- insert how we plan to do this here, im not really sure at the moment
 * Step requirement
--- Using Fitbit's propietry API, we will sync steps alloted from the users fitness band. They will be displayed in the app and once the Admin-set step requirement is reached, the app locking function of the app will disengage and allow the user access to the previously locked applications.
+-- Using Fitbit's proprietary API, we will sync steps allotted from the users fitness band. They will be displayed in the app and once the Admin-set step requirement is reached, the app locking function of the app will disengage and allow the user access to the previously locked applications.
 * Functional UI
 -- Interface will be attractive and functional at all resolutions, on varying devices, incorporating design elements
 from Google's material guidelines (https://material.io/guidelines/).
