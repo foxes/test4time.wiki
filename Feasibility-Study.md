@@ -5,10 +5,13 @@
 
 ### Frameworks/Libraries
 * Android (4.4 - 7.0.1)
+
 -- Application will developed for Android devices that are using software versions 4.4 (KitKat) to 7.0.1 (Nougat)
 * Fitbit API (JSON)
+
 -- Application will use Fitbit's proprietary API for many of its features
 * Jackson (JSON Parser)
+
 -- Used to access and manipulate data from Fitbit's proprietary API
 
 ### Feature Requirements
