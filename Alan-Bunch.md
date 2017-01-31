@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 4.25 hours
+### Total: 5.5 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -19,12 +19,12 @@
     + git bootcamp
 
 ![](http://i.imgur.com/3ns4fnF.png)
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
++ 1/26/2017
+  + 1 hours
+    + group meeting with sponsor
++ 1/30/2017
+  + .25 hours
+    + researched locking out apps
 + 1//2017
   +  hours
     + 
