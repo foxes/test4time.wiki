@@ -29,7 +29,7 @@
   * Parent/guardian has to be able to set the step requirement for their child, we will incorporate menu that will appear
     when you swipe down on the phone (with the app open) and uses a passcode to access a parental menu that can be used to add, alter, remove, or temporarily ignore the step requirement. 
 * App locking
-  * insert how we plan to do this here, im not really sure at the moment
+  * For now we plan to launch a background service that has a list of apps to block, where the service will launch our app as soon as it detects an app from that list has been launched. However, if the user has completed the required number of steps apps will not be blocked.
 * Step requirement
   * Using Fitbit's proprietary API, we will sync steps allotted from the users fitness band. They will be displayed in the app and once the Admin-set step requirement is reached, the app locking function of the app will disengage and allow the user access to the previously locked applications.
 * Functional UI
