@@ -21,7 +21,7 @@
   * The process for creating an application in iOS requires development to take place with direct access to Apple products. Additionally, Apple requires a much more rigorous development application than Google.
 * Knowledge of language
   * Our team has little to no experience with iOS development. Alternatively, our group has significant experience with Java. This made the decision to go the Android route very simple.
-* Fitbit popularity and API's openness
+* Fitbit's popularity & API
   * Fitbit, at the time of the creation of this document, has the largest marketshare of any fitness tracker. This means that they are the safest choice for the focus of our application. Additionally, their API is moderately easy to access - only requiring a developer account that can be made and verified relatively quickly. 
 
 ### Feature Requirements
