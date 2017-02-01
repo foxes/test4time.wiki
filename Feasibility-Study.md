@@ -58,6 +58,10 @@ from Google's material guidelines (https://material.io/guidelines/).
 * Halston Raddatz:
   * Working with design and construction of User Interface 
   * Working with admin panel
+* Alan Bunch:
+  * Working on implement background service to block apps.
+  * Working on UI.
+  * Other features on the android side.
 
 ### Team Work Policies
 * Meet with sponsor at least once every two weeks
