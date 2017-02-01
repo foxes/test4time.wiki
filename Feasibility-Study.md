@@ -14,6 +14,14 @@
 
   * Used to access and manipulate data from Fitbit's proprietary API
 
+### Rationale for approach
+* Android structure
+  * iOS is extremely locked down in comparison to Android. Our app will be able to lock out specific applications - a function that, as far as we can tell, is extremely complicated or even impossible on iOS
+* Accessibility of development in Android
+  * The process for creating an application in iOS requires development to take place with direct access to Apple products. Additionally, Apple requires a much more rigorous development application than Google.
+* Knowledge of language
+  * Our team has little to no experience with iOS development. Alternatively, our group has significant experience with Java. This made the decision to go the Android route very simple.
+
 ### Feature Requirements
 * "Admin"/Parent menu
   * Parent/guardian has to be able to set the step requirement for their child, we will incorporate menu that will appear
