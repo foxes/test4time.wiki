@@ -1,6 +1,6 @@
 # Journal for Trevor Chappell
 ----
-### Total: 2 hours
+### Total: 4.5 hours
 ---
 + 1/13/2017
   + .5 hour
@@ -14,3 +14,16 @@
     + Finished github bootcamp
     + Researched fitness tracker APIs
 ![](http://i.imgur.com/ChgRJ9t.png)
++ 1/24/2017
+  + 1 hour
+    + Researched android app development
+    + Downloaded and installed android development kit
++ 1/26/2017
+  + .5 hour
+    + Met with sponsor to finalize ideas.
++ 2/1/2017
+  + 1 hour
+    + Feasibility report
+    + Researched how step counters are designed for android. 
+
+
