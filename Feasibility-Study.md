@@ -49,7 +49,6 @@ from Google's material guidelines (https://material.io/guidelines/).
 ### System Organization
 * The Fitbit will sync its data with the Fitbit server. The Test4Time application will communicate with the Fitbit Server to retrieve and process the data.
 
-### Requirements/Solutions
 
 ### Division of Labor
 * David Fletcher:
