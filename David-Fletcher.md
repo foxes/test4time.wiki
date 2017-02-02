@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 8 hours
+### Total: 10 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -31,3 +31,7 @@
 + 1/29/2017
   + 2 hours
     + Worked on Feasibility Study
++ 2/01/2017
+  + 2 hours
+    + Worked on Feasibility Study
+    + Worked on Feasibility Slideshow
