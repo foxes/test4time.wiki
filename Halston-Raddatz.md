@@ -23,3 +23,18 @@
     + completed git bootcamp
 
 ![](http://i.imgur.com/oEKmpsA.png)
+
++ 1/24/2017
+  + 1 hour
+    + Researching fitness trackers & APIs
++ 1/26/2017
+  + 1.5 hours
+    + Meeting with sponsor
+    + discussed what we have been researching, decided to focus on Fitbits & Android
++ 1/27/2017
+  + 1.5 hours
+    + Installing Android studio/testing with HELLO WORLD program
+    + setting up fitbit dev account
++ 1/29/2017
+  + 2 hours
+    + Working on feasibility study git document & presentation
