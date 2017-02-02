@@ -1,6 +1,6 @@
 # Journal for Halston Raddatz
 ----
-### Total: x hours
+### Total: 12 hours
 ---
 + 1/13/2017
   + .5 hours
