@@ -62,6 +62,9 @@ from Google's material guidelines (https://material.io/guidelines/).
   * Working on implement background service to block apps.
   * Working on UI.
   * Other features on the android side.
+* Trevor Chappell:
+  * Design built in step counter.
+  * Contribute to backend data management. (storing separate accounts and associated date including step count and time earned)
 
 ### Team Work Policies
 * Meet with sponsor at least once every two weeks
