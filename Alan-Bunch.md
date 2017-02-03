@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 5.5 hours
+### Total: 7.5 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -25,9 +25,9 @@
 + 1/30/2017
   + .25 hours
     + researched locking out apps
-+ 1//2017
-  +  hours
-    + 
++ 2/1/2017
+  + 2 hours
+    + worked on setting up android studio and on the feasibility study
 + 1//2017
   +  hours
     + 
