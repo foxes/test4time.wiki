@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 12 hours
+### Total: 13 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -40,3 +40,7 @@
   + 2 hours
     + Finished up Feasibility Study
     + Converted Feasibility Study to pdf
+
++ 2/08/2017
+  + 1 hour
+    + OAuth2 Tutorial
