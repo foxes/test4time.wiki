@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 13 hours
+### Total: 13.5 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -44,3 +44,7 @@
 + 2/08/2017
   + 1 hour
     + OAuth2 Tutorial
+
++ 2/09/2017
+  + .5 hours
+    + Met with sponsor
