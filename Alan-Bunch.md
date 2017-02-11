@@ -28,40 +28,10 @@
 + 2/1/2017
   + 2 hours
     + worked on setting up android studio and on the feasibility study
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
-+ 1//2017
-  +  hours
-    + 
 
+
+
+
++ //2017
+  +  hours
+    + 
