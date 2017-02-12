@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 13.5 hours
+### Total: 15 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -48,3 +48,8 @@
 + 2/09/2017
   + .5 hours
     + Met with sponsor
+
++ 2/11/2017
+  + 1.5 hours
+    + Setup sample program for Fitbit API in Android Studio
+    + Registered Test4Time app on Fitbit website for testing
