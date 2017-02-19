@@ -1,6 +1,6 @@
 # Journal for Halston Raddatz
 ----
-### Total: 12 hours
+### Total: 32 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -38,3 +38,31 @@
 + 1/29/2017
   + 2 hours
     + Working on feasibility study git document & presentation
++ 1/31/2017
+  + 2 hours
+    + Working on feasibility study git document & presentation
++ 2/01/2017
+  + 2 hours
+    + Working on feasibility study git document & presentation
++ 2/8/2017
+  + 1 hours
+    + Met with sponsor
++ 2/11/2017
+  + 2 hours
+    + researching suitable android progressbar libraries
++ 2/12/2017
+  + 2 hours
+    + watched TheNewBoston's android development tutorials on youtube
++ 2/15/2017
+  + 3 hours
+    + developing app + learning android
++ 2/17/2017
+  + 3 hours
+    + developing app + learning android
++ 2/18/2017
+  + 2 hours
+    + developing app
++ 2/19/2017
+  + 3 hours
+    + developed workable UI reference, committed to github
+
