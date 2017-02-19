@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 15 hours
+### Total: 19 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -53,3 +53,12 @@
   + 1.5 hours
     + Setup sample program for Fitbit API in Android Studio
     + Registered Test4Time app on Fitbit website for testing
+
++ 2/15/2017
+  + 2 hours
+    + More OAuth2 Tutorial
+    + Fitbit Dev API
+
++ 2/18/2017
+  + 2 hours
+    + Researched OAuth2 Java Libraries
