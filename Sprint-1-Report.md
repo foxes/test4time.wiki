@@ -1,5 +1,4 @@
-####Sprint 1 Report: (Prepared by: David Fletcher, Halston Raddatz, 
-    Trevor Chappell, Alan Bunch)
+####Sprint 1 Report: (Prepared by: David Fletcher, Halston Raddatz, Trevor Chappell, Alan Bunch)
 
 ###Intended Progress
 
