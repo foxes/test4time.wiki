@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 19 hours
+### Total: 20 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -62,3 +62,8 @@
 + 2/18/2017
   + 2 hours
     + Researched OAuth2 Java Libraries
+    + Learned Apache HTTP Libraries
+
++ 2/19/2017
+  + 1 hour
+    + Worked on Sprint 1 Report
