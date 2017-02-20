@@ -1,6 +1,6 @@
 # Journal for Trevor Chappell
 ----
-### Total: 5.5 hours
+### Total: 10 hours
 ---
 + 1/13/2017
   + .5 hour
@@ -25,5 +25,14 @@
   + 1.5 hour
     + Feasibility report
     + Researched how step counters are designed for android. 
-
-
++ 2/3/2017
+  + 2 hour
+    + Installed android studio
+    + Ran basic app. Learned to use android studio. 
++ 2/8/2017
+  + 1 hour
+    + Researched saving and loading data for multiple accounts.
++ 2/10/2017
+  + 1.5 hour
+    + Started a simple application to show how multiple accounts will work.
+ 
