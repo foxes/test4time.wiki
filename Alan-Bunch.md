@@ -28,9 +28,12 @@
 + 2/1/2017
   + 2 hours
     + worked on setting up android studio and on the feasibility study
-
-
-
++ 2/16/2017
+  + 2 hours
+    + research app lockers and looked at old test4time code.
++ 2/19/2017
+  +  13 hours
+    + Researched android development (intents and background services etc.). Looked more at old test4time code. Coded up a locker that serves several of the project requirements.
 
 + //2017
   +  hours
