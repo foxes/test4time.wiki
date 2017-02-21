@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 22.5 hours
+### Total: 20.5 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -32,7 +32,7 @@
   + 2 hours
     + research app lockers and looked at old test4time code.
 + 2/19/2017
-  +  13 hours
+  +  11 hours
     + Researched android development (intents and background services etc.). Looked more at old test4time code. Coded up a locker that serves several of the project requirements.
 
 + //2017
