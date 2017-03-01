@@ -67,3 +67,8 @@
 + 2/19/2017
   + 1 hour
     + Worked on Sprint 1 Report
+
++ 2/28/2017
+  + 2 hours
+    + Worked on Fitbit API Communication
+    + Authorization working, HTTP Requests not working
