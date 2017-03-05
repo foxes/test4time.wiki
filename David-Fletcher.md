@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 20 hours
+### Total: 25 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -72,3 +72,13 @@
   + 2 hours
     + Worked on Fitbit API Communication
     + Authorization working, HTTP Requests not working
+
++ 3/4/2017
+  + 2 hours
+    + Calling Fitbit API but receiving a 403 Forbidden response
+
++ 3/5/2017
+  + 3 hours
+    + Troubleshooted 403 response on Fitbit Forums
+    + Fixed 403 response by requesting a new authorization token
+    + Successfully retrieving data from Fitbit API via command line
