@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 26 hours
+### Total: 28 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -86,3 +86,7 @@
 + 3/15/2017
   + 1 hour
     + Added permissions in Android manifest file
+
++ 3/16/2017
+  + 2 hours
+    + Added Intent to Android Application that sends app to Fitbit website for authentication
