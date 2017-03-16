@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 25 hours
+### Total: 26 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -82,3 +82,7 @@
     + Troubleshooted 403 response on Fitbit Forums
     + Fixed 403 response by requesting a new authorization token
     + Successfully retrieving data from Fitbit API via command line
+
++ 3/15/2017
+  + 1 hour
+    + Added permissions in Android manifest file
