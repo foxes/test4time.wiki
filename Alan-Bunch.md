@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 20.5 hours
+### Total: 35.5 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -35,6 +35,9 @@
   +  11 hours
     + Researched android development (intents and background services etc.). Looked more at old test4time code. Coded up a locker that serves several of the project requirements.
 
++ 3/18/2017
+  + 15 hours
+    + Coded a version of the app whitelist listview. Made the locker work with a whitelist. The whitelist now works with permanant storage.
 + //2017
   +  hours
     + 
