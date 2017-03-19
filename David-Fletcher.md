@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 28 hours
+### Total: 31 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -90,3 +90,7 @@
 + 3/16/2017
   + 2 hours
     + Added Intent to Android Application that sends app to Fitbit website for authentication
+
++ 3/18/2017
+  + 3 hours
+    + Attempted to implement Google Chrome Tabs
