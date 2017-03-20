@@ -37,7 +37,7 @@
 
 + 3/18/2017
   + 15 hours
-    + Coded a version of the app whitelist listview. Made the locker work with a whitelist. The whitelist now works with permanant storage.
+    + Coded a version of the app whitelist listview. Made the locker work with a whitelist. The whitelist now works with permanent storage.
 + 3/19/2017
   + 5 hours
     + Further integration of locker. Fixed usage access issue. Added locker disable and timer.
