@@ -65,4 +65,43 @@
 + 2/19/2017
   + 3 hours
     + developed workable UI reference, committed to github
++ 2/23/2017
+  + 1 hour
+    + met with sponsor @ bigbys coffee, discussed direction of app
++ 2/26/2017
+  + 1.5 hours
+    + installing android studio on arch computer @ GVSU (super annoying)
++ 3/01/2017
+  + 3 hours
+    + browsed android documentation on notifications and AlarmManager
+    + watched theNewBoston's youtube videos about push notifications
++ 3/05/2017
+  + 2 hours
+    + implemented visual-only notifications into sprint1 application
+    + notifications occur when timer is on, currently appear every 60,000 MS (1 minute) and go forever
++ 3/06/2017
+  + 2 hours
+    + figured out how to turn the notifications off, using a second alarmManager that uses the same intent as the first to call the .cancel() function. really confusing way of doing it, google. notifications are still only visual but now atleast turn off once the time elapses
++ 3/10/2017
+  + 2 hours
+    + installed and tested an application called Vysor which allows the mirroring of an android phone on a linux computer. will use for presentation during following sprints.
++ 3/16/2017
+  + 2 hours
+    + working on sharedMemory Preference to store variables when the app closes. this should eventually be replaced by Trevors user-storage functionality.
+    + currently doesnt work the best
++ 3/16/2017
+  + 1 hour
+    + more work on sharedmemory preferences, now works but sometimes bugs out when the app closes. probably just related to at what point the variables are being saved.
++ 3/18/2017 
+  + 3 hours
+    + pushed my notification/timer update to github since it seemed relatively stable after playing with it
++ 3/19/2017
+  + 5 hours
+    + integrated Alan's lock branch into the main branch, works but has a few bugs. the whitelist does not list itself, so the app will always lock itself out. and the app does not have any way to stop the lock, so once you start it, youre doomed to be trapped roever.
++ 3/20/2017
+  + 3 hours
+    + merged alans updated lock branch with the main branch. now is relatively working aside from bugs with timer and the lack of API to actually make it a functioning fitness app. app has working unlocking & locking thanks to Alan.
+
+
+
 
