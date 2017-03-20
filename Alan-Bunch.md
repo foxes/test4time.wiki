@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 35.5 hours
+### Total: 40.5 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -38,6 +38,9 @@
 + 3/18/2017
   + 15 hours
     + Coded a version of the app whitelist listview. Made the locker work with a whitelist. The whitelist now works with permanant storage.
++ 3/19/2017
+  + 5 hours
+    + Further integration of locker. Fixed usage access issue. Added locker disable and timer.
 + //2017
   +  hours
     + 
