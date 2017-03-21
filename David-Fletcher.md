@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 31 hours
+### Total: 40 hours
 ---
 + 1/13/2017
   + 10 minutes
