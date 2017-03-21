@@ -94,3 +94,15 @@
 + 3/18/2017
   + 3 hours
     + Attempted to implement Google Chrome Tabs
+
++ 3/19/2017
+  + 5 hours
+    + Google Chrome Tabs working for authentication
+    + Tested Fitbit API calls
+    + Researched android HTTP libraries
+
++ 3/20/2017
+  + 4 hours
+   + Fitbit API calls working via command line
+   + Tested Fitbit API calls via walking
+   + Attempted to implement into android application
