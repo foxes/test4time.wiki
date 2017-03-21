@@ -1,6 +1,6 @@
 # Journal for Trevor Chappell
 ----
-### Total: 10 hours
+### Total: 30.5 hours
 ---
 + 1/13/2017
   + .5 hour
@@ -35,4 +35,35 @@
 + 2/10/2017
   + 1.5 hour
     + Started a simple application to show how multiple accounts will work.
++ 2/14/2017
+  + 2 hour
+    + Continued learning android and developing sample accounts app.
++ 2/20/2017
+  + 3.5 hour
+    + Troubleshooting/Learning Android.
++ 2/23/2017
+  + 1 hour
+    + Meeting with sponsor.
++ 2/27/2017
+  + 2.5 hour
+    + Learning pop up windows rather than new page for accounts to go better with GUI.
++ 3/04/2017
+  + 1 hour
+    + Started attempt to integrate user accounts into app.
++ 3/11/2017
+  + 1.5 hour
+    + Learning how to store and load data when android app is open and closed.
++ 3/15/2017
+  + 2 hour
+    + Started to add functionality to add users.
++ 3/18/2017
+  + 2.5 hour
+    + Start making admin account work properly.
++ 3/19/2017
+  + 3 hour
+    + Got a simple version of user accounts and pop up window working in app.
++ 3/20/2017
+  + 1.5 hour
+    + Fixing bugs with admin account.
+
  
