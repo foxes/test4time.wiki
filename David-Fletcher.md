@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 40 hours
+### Total: 42 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -106,3 +106,7 @@
    + Fitbit API calls working via command line
    + Tested Fitbit API calls via walking
    + Attempted to implement into android application
+
++ 3/28/2017
+  + 2 hours
+    + Almost done with Android Fitbit Communication Class
