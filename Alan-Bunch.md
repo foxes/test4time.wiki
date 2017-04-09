@@ -41,6 +41,9 @@
 + 3/19/2017
   + 5 hours
     + Further integration of locker. Fixed usage access issue. Added locker disable and timer.
++ 4/8/2017
+  + 9 hours
+    + Fixed bugs with pressing buttons in certain states. Added system apps to the whitelist listview and sorted the items. Moved the data that communicates with the background service to hard storage.
 + //2017
   +  hours
     + 
