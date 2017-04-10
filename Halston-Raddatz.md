@@ -101,6 +101,22 @@
 + 3/20/2017
   + 3 hours
     + merged alans updated lock branch with the main branch. now is relatively working aside from bugs with timer and the lack of API to actually make it a functioning fitness app. app has working unlocking & locking thanks to Alan.
++ 3/26/2017
+  + 2 hours
+    + implemented a color selector using an library, attached to a button. users can now choose the color of their graph.
++ 4/4/2017
+  + .5 hours
+    + fixed gradle version being wrong and resulting in bad layout rendering. committed to github
++ 4/6/2017
+  + 2 hours
+    + fixed bugs with shared preferences saving incorrect values, now saves and reloads values when closed
++ 4/8/2017
+  + 4 hours
+    + merged with Alan's branch & manually fixed all conflicts. prepared for integration with API features
+    + started poster & completed sprint 3 report
+
+
+
 
 
 
