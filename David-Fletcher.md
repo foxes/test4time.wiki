@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 42 hours
+### Total: 58 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -110,3 +110,8 @@
 + 3/28/2017
   + 2 hours
     + Almost done with Android Fitbit Communication Class
+
++ 4/10/2017
+  + 16 hours
+    + Updated journal for all work done for sprint 3
+    + Worked on Fitbit API calls
