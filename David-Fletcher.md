@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 58 hours
+### Total: 61 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -115,3 +115,9 @@
   + 16 hours
     + Updated journal for all work done for sprint 3
     + Worked on Fitbit API calls
+
++ 4/11/2017
+  + 3 hours
+    + Fixed month bug 
+    + Added Auth changes (still not working)
+    
