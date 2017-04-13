@@ -1,6 +1,6 @@
 # Journal for Alan Bunch
 ----
-### Total: 40.5 hours
+### Total: 49.5 hours
 ---
 + 1/13/2017
   + .5 hours
