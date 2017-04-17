@@ -20,7 +20,7 @@ Communication was much the same as last sprint, but with less complex tasks to c
 
 ### Conclusion
 
-Coming out of sprint 3, our project is very nearly complete. If we look back at our goals for sprint 1, we listed the big tasks of this project to be: data storage, applocking, and API communication. We have completed all of these in at least a functional level. Everything could be improved upon, but we have a very large for our work going forward that we can use to show the success of our concept. Our sponsor has indicated that he is happy with design choices that we have made and is happy with the progress that we have made. We are very confident that we will have a very good showing at the project events.
+Coming out of sprint 3, our project is very nearly complete. If we look back at our goals for sprint 1, we listed the big tasks of this project to be: data storage, applocking, and API communication. We have completed all of these in at least a functional level. Everything could be improved upon, but we have a very large portion of our work going forward that we can use to show the success of our concept. Our sponsor has indicated that he is happy with design choices that we have made and is happy with the progress that we have made. We are very confident that we will have a very good showing at the project events.
 
 
 
