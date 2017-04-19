@@ -1,6 +1,6 @@
 # Journal for David Fletcher
 ----
-### Total: 61 hours
+### Total: 65 hours
 ---
 + 1/13/2017
   + 10 minutes
@@ -120,4 +120,7 @@
   + 3 hours
     + Fixed month bug 
     + Added Auth changes (still not working)
+
++ 4/18/2017
+  + Chrome Custom Tabs correctly returning to application
     
