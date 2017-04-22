@@ -44,6 +44,9 @@
 + 4/8/2017
   + 9 hours
     + Fixed bugs with pressing buttons in certain states. Added system apps to the whitelist listview and sorted the items. Moved the data that communicates with the background service to hard storage.
++ 4/15/2017
+  + 5 hours
+    + Removed some system apps from whitelist. Fixed bug that launches our app because whitelist occasionally goes null. Added Service launching on device boot. Made the locker reset every midnight as long as it wasn't manually unlocked.
 + //2017
   +  hours
     + 
