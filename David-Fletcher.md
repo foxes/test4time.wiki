@@ -123,4 +123,8 @@
 
 + 4/18/2017
   + Chrome Custom Tabs correctly returning to application
+
++ 4/25/2017
+  + 15 hours
+    + Worked on finishing up the application
     
