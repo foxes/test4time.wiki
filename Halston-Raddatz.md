@@ -1,6 +1,6 @@
 # Journal for Halston Raddatz
 ----
-### Total: 64 hours
+### Total: 84 hours
 ---
 + 1/13/2017
   + .5 hours
@@ -114,6 +114,32 @@
   + 4 hours
     + merged with Alan's branch & manually fixed all conflicts. prepared for integration with API features
     + started poster & completed sprint 3 report
++ 4/10/2017
+  + 2 hours
+    + Manually merged code from David's Authorization branch
+    + now pulling data from API calls, with hard coded user token
++ 4/16/2017
+  + 2 hours
+    + Merged Alan's updated locker branch, lots of bugfixes
++ 4/23/2017
+  + 8 hours
+    + Added settings button, removed unnecessary UI clutter
+    + setting button contains color selection, future fitbit auth button, and whitelist
+    + manual merge with David's updated auth branch
+    + research chrome custom tab flow
+    + got chrome custom tab authorization working by passing token into a Token reader activity
+    + wrote report, made video + slides
++ 4/25/2017
+  + 2 hours
+    + presented project to classes 
+    + installed application on Sponsors phone
+    + ate pizza
+
+
+
+
+
+
 
 
 
