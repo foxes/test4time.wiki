@@ -1,6 +1,6 @@
 # Journal for Trevor Chappell
 ----
-### Total: 30.5 hours
+### Total: 36.5 hours
 ---
 + 1/13/2017
   + .5 hour
@@ -65,5 +65,14 @@
 + 3/20/2017
   + 1.5 hour
     + Fixing bugs with admin account.
++ 4/10/2017
+  + 2 hour
+    + Trying to implement admin features without accounts.
++ 4/20/2017
+  + 2 hours
+    + Poster presentation and meeting with sponsor.
++ 4/25/2017
+  + 2 hours
+    + Class presentations
 
  
